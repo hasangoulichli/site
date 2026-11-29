@@ -1,18 +1,13 @@
-// ============================================================================
-// SITE DESIGN, THEME, TABS & FOCUS MODE CONFIGURATION
-// Managed visually via admin.html or edited directly here.
-// ============================================================================
-
 window.SITE_CONFIG = {
   theme: {
-    buttonRadius: "0.5rem",     // "0.25rem" (crisp), "0.5rem" (rounded), "9999px" (pill)
-    buttonStyle: "outlined",    // "outlined" | "tinted" | "solid"
+    buttonRadius: "0.5rem",
+    buttonStyle: "outlined",
     cardRadius: "0.75rem",
     frameRadius: "1.5rem",
-    surfaceMode: "obsidian",    // "obsidian" (#090B10) | "slate" (#0D1117)
+    surfaceMode: "obsidian",
     defaultLang: "en",
     defaultFocusMode: false,
-    defaultFontScale: 100       // Percentage: 90 to 120
+    defaultFontScale: 105
   },
   tabs: [
     { id: "home",         color: "#FF3B5C" },

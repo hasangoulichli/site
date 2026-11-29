@@ -1,1 +1,36 @@
+.padd-frame {
+  position: relative;
+  background-color: rgba(14, 18, 27, 0.95);
+  padding: 1.5rem;
+  margin: 1rem 0;
+  transition: all 0.25s ease;
+}
 
+@media (min-width: 640px) {
+  .padd-frame {
+    padding: 2rem;
+  }
+}
+
+.focus-bay {
+  position: relative;
+  padding: 2rem 1rem;
+  margin: 1rem 0;
+  border-radius: 1rem;
+  background-color: rgba(16, 21, 32, 0.96);
+  transition: all 0.25s ease;
+}
+
+@media (min-width: 640px) {
+  .focus-bay {
+    padding: 2.25rem 2.5rem;
+  }
+}
+
+.focus-reader-column {
+  max-width: 65ch;
+  margin: 0 auto;
+  color: #F3F4F6;
+  line-height: 1.82;
+  letter-spacing: 0.01em;
+}

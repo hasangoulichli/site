@@ -1,6 +1,6 @@
 // ============================================================================
 // PROFILE, NAVIGATION, TEACHING, BEYOND RESEARCH, CV & CONTACT DATA
-// Bilingual (EN & TR) — Exported cleanly from admin.html
+// Bilingual (EN & TR) — Updated with separate GAU & Technical High School entries
 // ============================================================================
 
 window.SITE_PROFILE = {
@@ -34,7 +34,7 @@ window.SITE_PROFILE = {
       bioParagraphs: [
         "I am a research psychologist and part-time lecturer in the Department of Psychology at Eastern Mediterranean University (EMU), holding an M.Sc. in Applied Cognitive Psychology from Utrecht University (funded by the EU Postgraduate Scholarship).",
         "My research investigates how people navigate real-world social environments—combining large-scale naturalistic field observation, ELAN micro-behavioral video coding, virtual reality (VR) experimental paradigms, and automated Python time-series pipelines.",
-        "Before transitioning into academia, I trained in electrical/electronic maintenance and worked for 12 years across hospitality operations and live casino tables (including 8 years as a croupier). Observing thousands of real-time human decisions under pressure shaped my focus on ecological validity, social mimicry, cognitive ergonomics, and human-AI epistemic trust."
+        "Before transitioning into academia, I trained in electrical/electronic maintenance, studied engineering fundamentals and logistics, and worked for 12 years across hospitality operations and live casino tables (including 8 years as a croupier). Observing thousands of real-time human decisions under pressure shaped my focus on ecological validity, social mimicry, cognitive ergonomics, and human-AI epistemic trust."
       ],
       interestsTitle: "Core Research Interests",
       interests: [
@@ -140,7 +140,7 @@ window.SITE_PROFILE = {
         },
         {
           heading: "Cross-Field Internships & Prior Industry Operations",
-          transferable: "Transferable strengths: Real-time decision observation under pressure, team shift supervision, survey methodology revamping, and hardware troubleshooting.",
+          transferable: "Transferable strengths: Real-time decision observation under pressure, team shift supervision, process optimization, and logistics coordination.",
           items: [
             {
               role: "Research & Development Intern",
@@ -155,16 +155,22 @@ window.SITE_PROFILE = {
               details: "Operated fast-paced live table games (Roulette, Blackjack, and multiple Poker variants) while managing high-pressure human interactions, strict regulatory compliance, and split-second calculations."
             },
             {
+              role: "Undergraduate Studies in Electrical & Electronics Engineering (Left Without Degree)",
+              org: "Girne American University (GAU) · Kyrenia, Cyprus",
+              period: "Sep 2007 – Feb 2008 & Sep 2013 – Sep 2014",
+              details: "Completed undergraduate coursework in engineering fundamentals, industrial engineering principles, and logistics. Initially paused studies due to financial constraints and later withdrew as academic interests shifted toward psychology; the process optimization and logistics perspective gained here directly supports large-scale field data workflows and multi-hundred-participant conference operations."
+            },
+            {
               role: "Steward Foreman (Stewarding Supervisor)",
               org: "Rocks Hotel & Casino · Kyrenia, Cyprus",
               period: "Aug 2009 – Sep 2013",
               details: "Supervised daily stewarding operations, inventory/material control, work-tracking workflows, and staff shift scheduling."
             },
             {
-              role: "Technical & Engineering Foundation",
-              org: "Girne American University & Sedat Simavi Technical High School",
-              period: "2006 – 2014",
-              details: "Graduated in Electrical/Electronic Maintenance & Repair Technology (8.85/10) and completed undergraduate coursework in Electrical & Electronics Engineering—providing practical intuition for lab hardware, VR setups, and computational tooling."
+              role: "Technical High School Diploma (Electrical / Electronic Maintenance & Repair)",
+              org: "Sedat Simavi Technical High School · Nicosia, Cyprus",
+              period: "2006 – 2009",
+              details: "Graduated with a Diploma in Electrical/Electronic Maintenance and Repair Technology (8.85 / 10.00), building practical intuition for hardware and diagnostics."
             }
           ]
         }
@@ -189,10 +195,16 @@ window.SITE_PROFILE = {
           details: "GPA: 3.84 / 4.00 (96.26 / 100.00; completed 4-year degree in 3 years) · 50% Undergraduate Merit Scholarship · 5× High Honour Certificates & 1× Honour Certificate."
         },
         {
-          degree: "Electrical & Electronics Engineering Coursework & Technical Diploma",
-          institution: "Girne American University (2007–2008, 2013–2014) · Sedat Simavi Technical High School (2006–2009)",
-          period: "2006 – 2014",
-          details: "Diploma in Electrical/Electronic Maintenance & Repair Technology (8.85 / 10.00) and foundational engineering coursework."
+          degree: "Electrical & Electronics Engineering (Undergraduate Coursework — Left Without Degree)",
+          institution: "Girne American University (GAU), Kyrenia, Cyprus",
+          period: "Sep 2007 – Feb 2008 & Sep 2013 – Sep 2014",
+          details: "Completed foundational coursework covering engineering fundamentals, industrial engineering principles, process optimization, and logistics. Initially paused studies due to financial constraints and later withdrew as academic interests shifted toward psychology; this systems and logistics background informs large-scale field data workflows and conference operations."
+        },
+        {
+          degree: "Diploma in Electrical/Electronic Maintenance and Repair Technology",
+          institution: "Sedat Simavi Technical High School, Nicosia, Cyprus",
+          period: "2006 – 2009",
+          details: "Graduation Grade: 8.85 / 10.00."
         }
       ],
       awardsTitle: "Grants, Fellowships & Honors",
@@ -253,7 +265,7 @@ window.SITE_PROFILE = {
       bioParagraphs: [
         "Doğu Akdeniz Üniversitesi (DAÜ) Psikoloji Bölümü'nde yarı zamanlı öğretim görevlisi ve araştırmacıyım. Uygulamalı Bilişsel Psikoloji yüksek lisansımı AB Yüksek Lisans Bursu kapsamında Utrecht Üniversitesi'nde tamamladım.",
         "Araştırmalarım, insanların gerçek sosyal ortamlarda nasıl karar verdiğine ve yönlendiğine odaklanır; büyük ölçekli doğal saha gözlemini, ELAN mikro-davranış video kodlamasını, sanal gerçeklik (VR) deney düzeneklerini ve Python zaman-serisi analiz hatlarını bir araya getiriyorum.",
-        "Akademiye geçmeden önce elektrik-elektronik bakım eğitimi aldım ve 12 yıl boyunca turizm/operasyon ile canlı oyun masalarında (8 yıl krupiye olarak) çalıştım. Baskı altında gerçekleşen binlerce anlık insan kararını gözlemlemek; ekolojik geçerlilik, sosyal taklit, bilişsel ergonomi ve insan-yapay zeka güveni konularına odaklanmamı şekillendirdi."
+        "Akademiye geçmeden önce elektrik-elektronik bakım eğitimi aldım, temel mühendislik ve lojistik dersleri okudum ve 12 yıl boyunca turizm/operasyon ile canlı oyun masalarında (8 yıl krupiye olarak) çalıştım. Baskı altında gerçekleşen binlerce anlık insan kararını gözlemlemek; ekolojik geçerlilik, sosyal taklit, bilişsel ergonomi ve insan-yapay zeka güveni konularına odaklanmamı şekillendirdi."
       ],
       interestsTitle: "Temel Araştırma Alanlarım",
       interests: [
@@ -347,99 +359,4 @@ window.SITE_PROFILE = {
               role: "Sempozyum ve Kongre Organizasyon Komitesi Üyesi",
               org: "DAÜ Psikoloji Bölümü",
               period: "2022 – 2024",
-              details: "7. Deneysel Bilişsel Psikoloji Sempozyumu (Ekim 2023) ile 14., 15. ve 16. DAÜ Psikoloji Günleri düzenleme komitelerinde görev aldım. 21. Ulusal Psikoloji Kongresi'nde (2022) VR & BDT, Uyku ve Nöropsikolojik Değerlendirme çalışma gruplarına katıldım."
-            },
-            {
-              role: "Kampüs Destek Görevleri (Kütüphane & Oryantasyon)",
-              org: "Doğu Akdeniz Üniversitesi",
-              period: "Ara 2021 – Eyl 2023",
-              details: "Özay Oral Kütüphanesi'nde Öğrenci Asistanı (Ara 2021 – Eki 2022) ve Öğrenci İşleri Oryantasyon Ekibi Üyesi (Ağu–Eyl 2022 & Eyl 2023) olarak görev yaptım."
-            }
-          ]
-        },
-        {
-          heading: "Farklı Alan Stajları ve Önceki Sektör Deneyimi",
-          transferable: "Aktarılabilir yetkinlikler: Yüksek stres altında gerçek zamanlı davranış gözlemi, vardiya ve ekip yönetimi, anket metodolojisi iyileştirme ve donanım bilgisi.",
-          items: [
-            {
-              role: "Araştırma ve Geliştirme (Ar-Ge) Stajyeri",
-              org: "Civic Space · Lefkoşa, Kıbrıs",
-              period: "Tem 2025 – Ağu 2025",
-              details: "Kurumsal anket metodolojisini yeniledim, 500+ kullanıcılı dijital araştırma kütüphanesini yönettim ve 200 katılımcılı uluslararası CiviCon konferansının lojistiğine destek verdim."
-            },
-            {
-              role: "Canlı Oyun Krupiyesi (Casino Croupier) — 8 Yıl",
-              org: "Merit Royal Hotel & Casino (2017–2021) · Liman Hotel & Casino (2014–2017) · Euro Casino (2013–2014)",
-              period: "Kas 2013 – Ağu 2021",
-              details: "Rulet, Blackjack ve çeşitli Poker masalarında yüksek baskı altında anlık hesaplama, kural uyumu ve karmaşık insan etkileşimi yönetimi deneyimi kazandım."
-            },
-            {
-              role: "Stewarding Şefi (Operasyon Sorumlusu)",
-              org: "Rocks Hotel & Casino · Girne, Kıbrıs",
-              period: "Ağu 2009 – Eyl 2013",
-              details: "Günlük operasyon denetimi, malzeme/envanter kontrolü, iş takip sistemleri ve personel vardiya planlamasını yönettim."
-            },
-            {
-              role: "Teknik ve Mühendislik Altyapısı",
-              org: "Girne Amerikan Üniversitesi & Sedat Simavi Endüstri Meslek Lisesi",
-              period: "2006 – 2014",
-              details: "Elektrik-Elektronik Bakım ve Onarım Teknolojisi diploması (8.85/10) ve Elektrik-Elektronik Mühendisliği lisans dersleri; bugünkü laboratuvar donanımı, VR kurulumları ve yazılım geliştirme süreçlerime pratik temel oluşturdu."
-            }
-          ]
-        }
-      ]
-    },
-    cv: {
-      title: "Özgeçmiş (CV)",
-      subtitle: "Akademik eğitim, burslar, ödüller ve teknik yetkinlik özeti.",
-      downloadLabel: "Tam CV'yi İndir (PDF)",
-      educationTitle: "Eğitim ve Akademik Dereceler",
-      education: [
-        {
-          degree: "Uygulamalı Bilişsel Psikoloji Yüksek Lisansı (M.Sc.)",
-          institution: "Utrecht Üniversitesi, Hollanda",
-          period: "Eyl 2024 – Eyl 2025",
-          details: "Not Ortalaması: 7.27 / 10.00 · AB Yüksek Lisans Bursu · Prof. Dr. Bert Theunissen, Prof. Dr. Maarten Prak ve Prof. Dr. Frits van Oostrom yürütücülüğünde Graduate Honors Interdisciplinary Seminars (GHIS) seçkisi."
-        },
-        {
-          degree: "Psikoloji Lisansı (Yüksek Şeref)",
-          institution: "Doğu Akdeniz Üniversitesi, Kıbrıs",
-          period: "Eyl 2021 – Haz 2024",
-          details: "GNO: 3.84 / 4.00 (96.26 / 100.00; 4 yıllık lisans 3 yılda tamamlandı) · %50 Başarı Bursu · 5× Yüksek Şeref & 1× Şeref Belgesi."
-        },
-        {
-          degree: "Elektrik-Elektronik Mühendisliği Dersleri & Teknik Lise Diploması",
-          institution: "Girne Amerikan Üniversitesi (2007–2008, 2013–2014) · Sedat Simavi EML (2006–2009)",
-          period: "2006 – 2014",
-          details: "Elektrik-Elektronik Bakım ve Onarım Teknolojisi Diploması (8.85 / 10.00) ve temel mühendislik dersleri."
-        }
-      ],
-      awardsTitle: "Burslar ve Akademik Ödüller",
-      awards: [
-        "AB Yüksek Lisans Bursu (2024–2025) — Utrecht Üniversitesi tam eğitim ücreti ve yaşam bursu.",
-        "DAÜ %50 Lisans Başarı Bursu (2021–2024) — Üstün akademik başarı bursu.",
-        "Yüksek Şeref ve Şeref Belgeleri (2021–2024) — 5× Yüksek Şeref & 1× Şeref Belgesi (DAÜ).",
-        "Başarı Belgesi (Tem 2023) — DAÜ Fikir ve Münazara Kulübü Kurucu Başkanlığı.",
-        "Teşekkür Belgeleri (3×, 2022–2023) — Sharenting araştırması veri desteği ve PSKL109 & FELS107 akran mentorluğu."
-      ],
-      skillsTitle: "Teknik, İstatistiksel ve Dil Yetkinlikleri",
-      skills: [
-        { category: "Programlama ve Veri Hatları", items: "Python (Pandas, SciPy, statsmodels, YOLO, zaman-serisi ayrıştırma), R, Power Query, React, Supabase, Vercel" },
-        { category: "İstatistik ve Modelleme", items: "SPSS, Jamovi, MPlus, G*Power · Lojistik Regresyon, ANCOVA, SEM, Tekrarlı Ölçümler & Çok Düzeyli Modeller, Karıştırıcı Kontrolü (Immortal Time Bias, İzleyici Etkisi)" },
-        { category: "Deneysel ve Davranışsal Araçlar", items: "ELAN (video mikro-kodlama), Sanal Gerçeklik (VR) deney kurulumları, Qualtrics, SurveyMonkey, GIMP, Canva" },
-        { category: "Diller", items: "Türkçe (Ana Dil) · İngilizce (İleri / C1; IELTS Academic 7.0 — Okuma: 8.0, Dinleme: 7.5, Yazma: 6.0, Konuşma: 6.0) · Rusça (Temel A1)" }
-      ]
-    },
-    contact: {
-      title: "İletişim ve İş Birliği",
-      subtitle: "2027 doktora danışmanlık görüşmeleri, doğal gözlem çalışmaları ve hesaplamalı bilişsel bilim iş birliklerine açığım.",
-      note: "Doktora başvuruları, araştırma iş birlikleri veya derslerle ilgili sorular için en hızlı iletişim yolu e-postadır.",
-      emails: [
-        { label: "Akademik E-posta (DAÜ)", value: "hasan.goulichli@emu.edu.tr" },
-        { label: "Kişisel E-posta", value: "hasangoulichli@gmail.com" }
-      ],
-      locationLabel: "Konum",
-      locationValue: "Girne, Kıbrıs"
-    }
-  }
-};
+              details: "7.
